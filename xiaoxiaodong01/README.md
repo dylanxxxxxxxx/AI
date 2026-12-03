@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 链接 |
 |------|------|------|
+| 2026-12-03 | GPT2 × 早安 × 细密方格 × 阶梯圆形 × 十城卡页 | [md](./2026-12-03-grid-stepped-circle-card.md) · [原帖](https://x.com/xiaoxiaodong/status/2128298398650691879) |
 | 2026-12-01 | GPT2 × 早安 × 朦胧 × 软边光影剪影 × 一城一色 | [md](./2026-12-01-soft-edge-city-silhouette.md) · [原帖](https://x.com/xiaoxiaodong/status/2127262953166840307) |
 | 2026-11-27 | GPT2 × 转绘 × 数字折射艺术 × 上下双联海报 × 提示词 | [md](./2026-11-27-digital-refraction-diptych.md) · [原帖](https://x.com/xiaoxiaodong/status/2125999282805449073) |
 | 2026-11-23 | GPT2 × 早安 × 新复古几何 × 暖调纸底海报 × 提示词 | [md](./2026-11-23-neoretro-geometric-morning.md) · [原帖](https://x.com/xiaoxiaodong/status/2124677172556358115) |
