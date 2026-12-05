@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 链接 |
 |------|------|------|
+| 2026-12-05 | GPT2 × 早安 × 静默 × 弧线 × 光带 × 美学提示词 | [md](./2026-12-05-silent-arc-lightband.md) · [原帖](https://x.com/xiaoxiaodong/status/2129018843171619139) |
 | 2026-12-03 | GPT2 × 早安 × 细密方格 × 阶梯圆形 × 十城卡页 | [md](./2026-12-03-grid-stepped-circle-card.md) · [原帖](https://x.com/xiaoxiaodong/status/2128298398650691879) |
 | 2026-12-01 | GPT2 × 早安 × 朦胧 × 软边光影剪影 × 一城一色 | [md](./2026-12-01-soft-edge-city-silhouette.md) · [原帖](https://x.com/xiaoxiaodong/status/2127262953166840307) |
 | 2026-11-27 | GPT2 × 转绘 × 数字折射艺术 × 上下双联海报 × 提示词 | [md](./2026-11-27-digital-refraction-diptych.md) · [原帖](https://x.com/xiaoxiaodong/status/2125999282805449073) |
