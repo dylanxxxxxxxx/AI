@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 链接 |
 |------|------|------|
+| 2026-12-10 | GPT2 × 转绘 × 水彩 × 童趣 × VOL.380（条纹蜡笔手账） | [md](./2026-12-10-striped-crayon-journal.md) · [原帖](https://x.com/xiaoxiaodong/status/2130709928650432757) |
 | 2026-12-08 | GPT2 × 绒线涂鸦 × 日常暖白 × 贴纸模板 × 九宫格 | [md](./2026-12-08-yarn-doodle-nine-grid.md) · [原帖](https://x.com/xiaoxiaodong/status/2129765366050206033) |
 | 2026-12-05 | GPT2 × 早安 × 静默 × 弧线 × 光带 × 美学提示词 | [md](./2026-12-05-silent-arc-lightband.md) · [原帖](https://x.com/xiaoxiaodong/status/2129018843171619139) |
 | 2026-12-03 | GPT2 × 早安 × 细密方格 × 阶梯圆形 × 十城卡页 | [md](./2026-12-03-grid-stepped-circle-card.md) · [原帖](https://x.com/xiaoxiaodong/status/2128298398650691879) |
