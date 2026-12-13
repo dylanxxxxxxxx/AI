@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 链接 |
 |------|------|------|
+| 2026-12-13 | GPT2 × 早安 × 极细交叠曲线 × 细竖线 × 十城海报 | [md](./2026-12-13-fine-curve-morning-poster.md) · [原帖](https://x.com/xiaoxiaodong/status/2131914720785605053) |
 | 2026-12-12 | GPT2 × 金线水墨山境·清雅浪漫·节日海报 × 美学 | [md](./2026-12-12-gold-line-ink-landscape.md) · [原帖](https://x.com/xiaoxiaodong/status/2131399835832242673) |
 | 2026-12-11 | GPT2 × 单色线描·清爽纸感·生活说明海报 × 简约 | [md](./2026-12-11-mono-line-instruction-poster.md) · [原帖](https://x.com/xiaoxiaodong/status/2131007951318217153) |
 | 2026-12-10 | GPT2 × 转绘 × 水彩 × 童趣 × VOL.380（条纹蜡笔手账） | [md](./2026-12-10-striped-crayon-journal.md) · [原帖](https://x.com/xiaoxiaodong/status/2130709928650432757) |
