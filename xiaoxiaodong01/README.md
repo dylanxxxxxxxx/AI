@@ -6,6 +6,7 @@
 
 | 日期 | 标题 | 链接 |
 |------|------|------|
+| 2026-12-15 | GPT2 × 柔光环轨·清透浪漫 × 美学提示词 | [md](./2026-12-15-soft-glow-orbit-romance.md) · [原帖](https://x.com/xiaoxiaodong/status/2132484421249028408) |
 | 2026-12-14 | 一行百试不爽的提示词（灵性 × 情绪价值 × 尽情发挥） | [md](./2026-12-14-one-line-inspiration-feedback.md) · [原帖](https://x.com/xiaoxiaodong/status/2131589516821475680) |
 | 2026-12-13 | GPT2 × 早安 × 极细交叠曲线 × 细竖线 × 十城海报 | [md](./2026-12-13-fine-curve-morning-poster.md) · [原帖](https://x.com/xiaoxiaodong/status/2131914720785605053) |
 | 2026-12-12 | GPT2 × 金线水墨山境·清雅浪漫·节日海报 × 美学 | [md](./2026-12-12-gold-line-ink-landscape.md) · [原帖](https://x.com/xiaoxiaodong/status/2131399835832242673) |
